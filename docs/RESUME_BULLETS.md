@@ -15,6 +15,17 @@ This file contains concise resume wording for the analyses completed in this rep
 
 **Metric caveats:** The dataset is synthetic and its currency is unspecified. Gross profit is an estimate based on product cost per unit and excludes operating expenses. Return reason percentages are shares of return records, not product return rates.
 
+## Current resume entry (December 2026)
+
+This is the version used on the resume now. It replaces the project entry above, which describes the original MySQL-only work.
+
+**D2C E-commerce Sales & Customer Experience Analytics** | *MySQL, Snowflake, BigQuery, Python, LLM API*
+
+- Validated a 6-table sales database (1,250 orders, 2,042 items, 494 reviews) with zero order-total discrepancies, then re-ran it in Snowflake and BigQuery and matched all 8 headline MySQL KPIs exactly.
+- Spotted a 12.89% YoY drop in delivered order value (Oct '24 vs Oct '25) with SQL window functions, and ranked 28 products; top seller Alpha Arbutin Serum drove ~$76.5K revenue at ~50% margin.
+- Traced 35.44% of returns to skin irritation, then tagged 494 real Sephora reviews with an LLM API in Python: irritation led 46.67% of 1-2 star reviews, and LLM sentiment matched star ratings 95.95% of the time. **(Pending: add the 50-review hand-check agreement rate before using this bullet.)**
+- Forecast the next 3 months of revenue in Python, backtesting a moving average against Prophet on a 6-month holdout; chose the moving average (30% vs 52% MAPE) and projected Q1 2026 at 1.7% below Q1 2025.
+
 ## Separate credential
 
 **GenAI Powered Data Analytics Job Simulation — Forage**  
