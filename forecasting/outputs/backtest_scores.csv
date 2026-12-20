@@ -1,0 +1,4 @@
+model,MAE,MAPE_%
+3-month moving average,13941.05,30.37
+Seasonal naive (last year),15777.65,47.13
+Prophet,18038.63,51.76
