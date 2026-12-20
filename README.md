@@ -1,6 +1,6 @@
 # D2C Skincare E-Commerce Sales & Customer Experience Analytics
 
-**Portfolio project | MySQL 8.0 | Entry-level Data Analyst**
+**Portfolio project | MySQL 8.0 · Snowflake · BigQuery · Python · LLM API | Entry-level Data Analyst**
 
 ## Project overview
 
@@ -37,6 +37,16 @@ Main relationships:
 - `Customers.customer_id` → `Reviews.customer_id`
 - `Products.product_id` → `Reviews.product_id`
 - `Orders.order_id` → `Reviews.order_id`
+
+## Extensions (December 2026)
+
+Three follow-ups built on the original MySQL work. Each folder has its own README with method, results and run steps.
+
+| Extension | Folder | Headline result |
+|---|---|---|
+| **Snowflake + BigQuery re-run** | [`warehouse/`](warehouse/) | Loaded the 6 tables into both warehouses (free tiers) and re-ran the SQL. All 8 headline numbers match MySQL exactly in both. Snowflake reads the CSVs straight from this repo via its Git integration. |
+| **LLM review tagging** | [`llm_review_tagging/`](llm_review_tagging/) | The project's reviews have ratings only, so 494 real Sephora face-care reviews were tagged for theme and sentiment through an LLM API. LLM sentiment matched star ratings 95.95% of the time. Skin irritation is the main theme in 46.67% of 1-2 star reviews, supporting the 35.44% skin-irritation return finding. |
+| **3-month revenue forecast** | [`forecasting/`](forecasting/) | Compared a 3-month moving average, seasonal naive and Prophet on a 6-month holdout. The moving average won (30% MAPE) and forecasts Q1 2026 delivered revenue of 118,929, about 1.7% below Q1 2025. |
 
 ## Tools and SQL skills
 
@@ -110,6 +120,9 @@ These values were observed in the supplied synthetic data and should be rechecke
 │   ├── 03_sales_and_orders.sql
 │   ├── 04_product_performance.sql
 │   └── 05_returns_and_reviews.sql
+├── warehouse/                 # Snowflake + BigQuery loaders, analysis SQL, screenshots
+├── llm_review_tagging/        # Python + LLM API theme/sentiment tagging
+├── forecasting/               # Python revenue forecast (moving average, Prophet)
 ├── data/
 │   ├── Customers.csv
 │   ├── Orders.csv

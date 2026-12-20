@@ -37,3 +37,11 @@ Keep this credential separate from the skincare project. The simulation covers a
 
 **What are the limitations?**  
 “The dataset is synthetic, the currency is unspecified, estimated gross profit excludes operating expenses, and the return reason share is not the same as a product return rate.”
+
+## Extension bullets (December 2026)
+
+- Migrated the 6-table dataset to Snowflake and BigQuery (free tiers), translated the MySQL queries to both dialects, and confirmed all 8 headline KPIs matched MySQL exactly; loaded Snowflake directly from GitHub using its Git integration.
+- Tagged 494 real skincare reviews for theme and sentiment by calling an LLM API from Python with a fixed JSON schema; LLM sentiment matched star ratings 95.95% of the time, and skin irritation led 1-2 star reviews at 46.67%, supporting the 35.44% skin-irritation return finding.
+- Forecast the next 3 months of revenue in Python, backtesting a moving average against Prophet on a 6-month holdout; chose the moving average (30% MAPE vs 52%) and projected Q1 2026 revenue 1.7% below Q1 2025.
+
+Before using the LLM bullet, complete the 50-review hand check in `llm_review_tagging/outputs/hand_check_50.csv` and add the agreement rate.

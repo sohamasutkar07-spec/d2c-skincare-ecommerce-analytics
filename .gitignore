@@ -1,0 +1,3 @@
+warehouse/bigquery/00_load_raw_tables.generated.sql
+__pycache__/
+.env
